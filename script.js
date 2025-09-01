@@ -19,15 +19,15 @@ let countdown;
 const quizArray = [
     {
         id: "0",
-        question: "Which is the most widely spoken language in the world?",
-        options: ["Spanish", "Mandarin", "English", "German"],
-        correct: "Mandarin",
+        question: "Which of the following python data type is mutable?",
+        options: ["int", "float", "tuple", "list"],
+        correct: "list",
     },
     {
         id: "1",
-        question: "Which is the only continent in the world without a desert?",
-        options: ["North America", "Asia", "Africa", "Europe"],
-        correct: "Europe",
+        question: "Which keyword is used to define a function in python?",
+        options: ["function", "define", "def", "func"],
+        correct: "def",
     },
     {
         id: "2",
@@ -216,4 +216,5 @@ startButton.addEventListener("click", () => {
 window.onload = () => {
     startScreen.classList.remove("hide");
     displayContainer.classList.add("hide");
+
 };
